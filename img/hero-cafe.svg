@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" role="img" aria-labelledby="title desc">
+  <title id="title">Taza de café y paisaje cafetero</title><desc id="desc">Ilustración simple de una taza sobre una mesa con hojas y granos de café.</desc>
+  <rect width="700" height="520" rx="28" fill="#E0A030"/>
+  <circle cx="520" cy="145" r="92" fill="#FBF6EF" opacity=".9"/>
+  <path d="M0 360 Q160 270 300 350 T700 330 V520 H0Z" fill="#2F6B4F"/>
+  <path d="M45 340 Q130 220 220 330 M120 330 Q210 185 300 320 M220 330 Q330 200 420 320" fill="none" stroke="#24573f" stroke-width="18"/>
+  <ellipse cx="350" cy="410" rx="190" ry="24" fill="#2A1E17" opacity=".25"/>
+  <path d="M210 255 h250 l-28 145 q-6 32-38 32H276q-32 0-38-32z" fill="#FBF6EF"/>
+  <path d="M460 292 q92 0 72 76-18 68-96 44" fill="none" stroke="#FBF6EF" stroke-width="28"/>
+  <ellipse cx="335" cy="255" rx="125" ry="28" fill="#2A1E17"/>
+  <ellipse cx="335" cy="255" rx="105" ry="17" fill="#5C3824"/>
+  <path d="M300 220 q20-60 70-80M350 220 q55-56 90-38M315 130 q-30-20-48-60" fill="none" stroke="#FBF6EF" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+  <g fill="#2A1E17"><ellipse cx="155" cy="430" rx="15" ry="23" transform="rotate(35 155 430)"/><ellipse cx="205" cy="450" rx="15" ry="23" transform="rotate(-20 205 450)"/><ellipse cx="530" cy="390" rx="15" ry="23" transform="rotate(20 530 390)"/></g>
+</svg>

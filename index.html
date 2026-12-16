@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Tunki | Café de especialidad de Chanchamayo en Lima</title>
+  <meta name="description" content="Café de especialidad peruano tostado en Lima. Compra granos y molido de Chanchamayo, Villa Rica y Pichanaki.">
+  <meta name="keywords" content="café de especialidad, café peruano, Chanchamayo, tostaduría Lima">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container" aria-label="Navegacion principal">
+      <a class="navbar-brand brand" href="index.html" aria-label="Café Tunki - inicio"><span aria-hidden="true">☕</span> Café Tunki</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="testimonios.html">Testimonios</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq.html">Preguntas</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Café peruano de especialidad</p>
+          <h1>Del cafetal a tu taza</h1>
+          <p>Descubre cafés tostados en Lima con sabores únicos de Chanchamayo, Villa Rica y Pichanaki.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="catalogo.html">Ver catálogo</a>
+            <a class="btn btn-outline-light" href="contacto.html">Cotizar café</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="img/hero-cafe.svg" alt="Ilustración simple de una taza de café sobre el paisaje cafetero" width="700" height="520">
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-heading"><p class="eyebrow">Explora</p><h2>Nuestras categorías</h2></div>
+      <div class="category-grid">
+        <a class="category-card" href="catalogo.html?categoria=Cafés de origen"><span>01</span><h3>Cafés de origen</h3><p>Notas claras y trazables.</p></a>
+        <a class="category-card" href="catalogo.html?categoria=Blends de la casa"><span>02</span><h3>Blends de la casa</h3><p>Equilibrio para todos los días.</p></a>
+        <a class="category-card" href="catalogo.html?categoria=Accesorios"><span>03</span><h3>Accesorios</h3><p>Prepara mejor en casa.</p></a>
+        <a class="category-card" href="catalogo.html?categoria=Suscripciones"><span>04</span><h3>Suscripciones</h3><p>Tu café siempre fresco.</p></a>
+      </div>
+    </section>
+
+    <section class="section featured-section">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">Favoritos</p><h2>Cafés destacados</h2></div>
+        <div id="featured-products" class="product-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="container calculator-banner">
+      <div><p class="eyebrow">Calculadora</p><h2>¿Cuánto café necesitas?</h2><p>Calcula gramos y bolsas según las personas y las tazas del mes.</p></div>
+      <a class="btn btn-primary" href="catalogo.html#calculadora">Calcular</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>Café Tunki</strong><p>Café peruano tostado con cuidado.</p></div>
+      <div><strong>Visítanos</strong><p>Miraflores, Lima</p></div>
+      <div><strong>Síguenos</strong><p>Instagram · WhatsApp</p></div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

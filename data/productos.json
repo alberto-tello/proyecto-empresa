@@ -1,0 +1,14 @@
+[
+  {"id":1,"nombre":"Chanchamayo lavado 250 g","categoria":"Cafés de origen","precio":36,"descripcion":"Perfil floral y suave, tostado artesanal.","molienda":"Filtro","imagen":"img/photos/cherries.jpg"},
+  {"id":2,"nombre":"Villa Rica honey 250 g","categoria":"Cafés de origen","precio":39,"descripcion":"Notas a miel y frutas maduras.","molienda":"Todos los métodos","imagen":"img/photos/plantation.jpg"},
+  {"id":3,"nombre":"Pichanaki natural 250 g","categoria":"Cafés de origen","precio":38,"descripcion":"Cacao suave y frutos secos.","molienda":"Espresso","imagen":"img/photos/unsplash-beans.jpg"},
+  {"id":4,"nombre":"Blend Desayuno 250 g","categoria":"Blends de la casa","precio":29,"descripcion":"Mezcla equilibrada para comenzar el día.","molienda":"Todos los métodos","imagen":"img/photos/breakfast.jpg"},
+  {"id":5,"nombre":"Blend Espresso 250 g","categoria":"Blends de la casa","precio":32,"descripcion":"Cuerpo intenso y crema persistente.","molienda":"Espresso","imagen":"img/photos/coffee-detail.jpg"},
+  {"id":6,"nombre":"Descafeinado 250 g","categoria":"Blends de la casa","precio":35,"descripcion":"Sabor envolvente sin cafeína.","molienda":"Filtro","imagen":"img/photos/decaf.jpg"},
+  {"id":7,"nombre":"Prensa francesa 600 ml","categoria":"Accesorios","precio":85,"descripcion":"Vidrio resistente para preparaciones completas.","molienda":"Prensa","imagen":"img/photos/french-press.jpg"},
+  {"id":8,"nombre":"Molinillo manual","categoria":"Accesorios","precio":120,"descripcion":"Molienda ajustable y compacta.","molienda":"Todos los métodos","imagen":"img/photos/grinder.jpg"},
+  {"id":9,"nombre":"Filtros V60 (100 u.)","categoria":"Accesorios","precio":22,"descripcion":"Filtros de papel para extracción limpia.","molienda":"Filtro","imagen":"img/photos/filters.jpg"},
+  {"id":10,"nombre":"Plan mensual","categoria":"Suscripciones","precio":34,"descripcion":"Una bolsa de 250 g cada mes.","molienda":"A elegir","imagen":"img/photos/beans-table.jpg"},
+  {"id":11,"nombre":"Plan quincenal","categoria":"Suscripciones","precio":62,"descripcion":"Dos bolsas mensuales según tu consumo.","molienda":"A elegir","imagen":"img/photos/coffee-bags.jpg"},
+  {"id":12,"nombre":"Plan oficina","categoria":"Suscripciones","precio":110,"descripcion":"Un kilogramo mensual para equipos.","molienda":"A elegir","imagen":"img/photos/coffee-work.jpg"}
+]
